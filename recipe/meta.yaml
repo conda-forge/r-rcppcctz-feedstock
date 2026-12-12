@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppcctz
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2c3643b4218ef2008470a4b2d8feb519c217e5570d34a1ecf117e0f8d14a637e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
